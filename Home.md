@@ -46,7 +46,7 @@ To update, replace the old jar with the new one. Your notes are kept in a separa
 
 Press **N** in game to open the notebook.
 
-![The notebook with a current goal and a pinned note](images/Note2.png)
+![The notebook with a current goal and a pinned note](https://github.com/Pickering-Cloud/minecraft_note-to-self/blob/main/docs/images/Note2.png)
 
 ### Current goal
 
@@ -69,7 +69,7 @@ Below the goal is the list of notes. Click a note to select it, then use the but
 
 Notes are plain text and can span several lines. The editor fills the screen and shows how many characters you have used out of 4000 below the box.
 
-![The note editor with a long note and the character counter](images/Note1.png)
+![The note editor with a long note and the character counter](https://github.com/Pickering-Cloud/minecraft_note-to-self/blob/main/docs/images/Note1.png)
 
 Press **Save** to keep your changes, or **Cancel** (or Escape) to leave without saving. A note must contain some text to be saved.
 
@@ -122,15 +122,15 @@ The percentage updates about once a second while the screen is open. "On joining
 5. Press **Fires: Once** to switch between **Once** and **Every time**. For Every time, type a cooldown in minutes in the box beside it.
 6. Press **Save**.
 
-![The reminder editor with two conditions, neither met yet](images/Reminder1.png)
+![The reminder editor with two conditions, neither met yet](https://github.com/Pickering-Cloud/minecraft_note-to-self/blob/main/docs/images/Reminder1.png)
 
 The editor marks each condition **[Met]** or **[Not yet]**, and shows item counts such as `(0/3)`. The total at the top right shows how many conditions are met.
 
-![The same reminder with one of two conditions met](images/Reminder3.png)
+![The same reminder with one of two conditions met](https://github.com/Pickering-Cloud/minecraft_note-to-self/blob/main/docs/images/Reminder3.png)
 
 When a reminder fires, a toast appears in the top right corner:
 
-![A reminder toast in game](images/Reminder4.jpeg)
+![A reminder toast in game](https://github.com/Pickering-Cloud/minecraft_note-to-self/blob/main/docs/images/Reminder4.jpeg)
 
 Changing a reminder's conditions or firing policy re-arms it, so an edited reminder can fire again.
 
@@ -138,7 +138,7 @@ Changing a reminder's conditions or firing policy re-arms it, so an edited remin
 
 On the condition screen, press **Type** to cycle through the condition types. Each type asks for different details. A line at the bottom shows the condition as it will read in the list, in green when it is valid.
 
-![Adding a "Has items" condition for 2 sticks](images/Reminder2.png)
+![Adding a "Has items" condition for 2 sticks](https://github.com/Pickering-Cloud/minecraft_note-to-self/blob/main/docs/images/Reminder2.png)
 
 For items, tags, dimensions and biomes, press **Choose...** to open a searchable list instead of typing the ID. Search by the name you see in game or by the ID. The list includes everything from every installed mod.
 
